@@ -1,6 +1,7 @@
 ### Hackintosh-Lenovo-V310-14ISK-EFI-OpenCore
 
-A Hackintosh EFI backup and share for Lenovo-V310-14ISK (Open core 0.9.5)  
+This repository is used to backup and share a Hackintosh EFI for Lenovo-V310-14ISK (Open core 0.9.5).  
+I need to try the OS before I buy the equipment.  
 
 ***
 
